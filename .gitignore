@@ -2,5 +2,7 @@
 __pycache__/
 *.pyc
 *.log
+*.rbxlx.lock
+*.rbxl.lock
 /before.json
 /after.json
